@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 46</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-btn:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+  <script>
+    function playAudio(text) {
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio anterior
+        window.speechSynthesis.cancel();
+
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para Italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais natural (opcional)
+
+        // Tenta encontrar uma voz italiana específica (opcional, mas melhora a qualidade se disponível)
+        const voices = window.speechSynthesis.getVoices();
+        const italianVoice = voices.find(voice => voice.lang.includes('it'));
+        if (italianVoice) {
+            utterance.voice = italianVoice;
+        }
+
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a reprodução automática de áudio.");
+      }
+    }
+    
+    // Carrega as vozes assim que estiverem disponíveis (correção para alguns navegadores)
+    window.speechSynthesis.onvoiceschanged = function() {
+        window.speechSynthesis.getVoices();
+    };
+  </script>
+</head>
+<body>
+
+<h1>📘 Aula 46: Sotaques e Dialetos 🇮🇹<br>(Accenti e Dialetti)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 46. Uma das maiores riquezas da Itália é sua incrível diversidade linguística. Falar de uma única "língua italiana" é uma simplificação. Hoje, vamos explorar o fascinante mundo dos sotaques e dialetos, as "Várias Itálias" que convivem no dia a dia. Vamos estudar <strong>regionalismos, provérbios e expressões locais</strong>. Entender este mosaico linguístico não é apenas uma curiosidade, mas uma habilidade de nível C1/C2 que permite uma compreensão muito mais profunda e autêntica da cultura italiana e de como os italianos realmente se comunicam entre si. <em>Allora, siete pronti per un viaggio linguistico da Nord a Sud?</em> (Então, estão prontos para uma viagem linguística do Norte ao Sul?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Variedades Linguísticas</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>L'accento</strong> <button class="audio-btn" onclick="playAudio('L\'accento')">🔊</button></td>
+    <td>O sotaque<br><span class="ipa">/latˈtʃɛn.to/</span><br><span class="pronuncia-guia">(La-TCHÊN-to)</span></td>
+    <td><strong>Il proverbio</strong> <button class="audio-btn" onclick="playAudio('Il proverbio')">🔊</button></td>
+    <td>O provérbio<br><span class="ipa">/il proˈvɛr.bjo/</span><br><span class="pronuncia-guia">(Il pro-VÉR-bio)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il dialetto</strong> <button class="audio-btn" onclick="playAudio('Il dialetto')">🔊</button></td>
+    <td>O dialeto<br><span class="ipa">/il djaˈlɛt.to/</span><br><span class="pronuncia-guia">(Il dia-LÉT-to)</span></td>
+    <td><strong>Il modo di dire</strong> <button class="audio-btn" onclick="playAudio('Il modo di dire')">🔊</button></td>
+    <td>A expressão idiomática<br><span class="ipa">/il ˈmɔ.do di ˈdi.re/</span><br><span class="pronuncia-guia">(Il MÓ-do di DÍ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La parlata / La cadenza</strong> <button class="audio-btn" onclick="playAudio('La parlata')">🔊</button></td>
+    <td>O falar / A cadência<br><span class="ipa">/la parˈla.ta/, /la kaˈdɛn.tsa/</span><br><span class="pronuncia-guia">(La par-LÁ-ta / La ca-DÊN-tsa)</span></td>
+    <td><strong>Comprensibile</strong> <button class="audio-btn" onclick="playAudio('Comprensibile')">🔊</button></td>
+    <td>Compreensível<br><span class="ipa">/kom.prenˈsi.bi.le/</span><br><span class="pronuncia-guia">(Com-pren-SÍ-bi-le)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il regionalismo</strong> <button class="audio-btn" onclick="playAudio('Il regionalismo')">🔊</button></td>
+    <td>O regionalismo<br><span class="ipa">/il re.dʒo.naˈli.zmo/</span><br><span class="pronuncia-guia">(Il re-djo-na-LÍZ-mo)</span></td>
+    <td><strong>Incomprensibile</strong> <button class="audio-btn" onclick="playAudio('Incomprensibile')">🔊</button></td>
+    <td>Incompreensível<br><span class="ipa">/in.kom.prenˈsi.bi.le/</span><br><span class="pronuncia-guia">(In-com-pren-SÍ-bi-le)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il Nord</strong> <button class="audio-btn" onclick="playAudio('Il Nord')">🔊</button></td>
+    <td>O Norte<br><span class="ipa">/il ˈnɔrd/</span><br><span class="pronuncia-guia">(Il nórd)</span></td>
+    <td><strong>Il gergo</strong> <button class="audio-btn" onclick="playAudio('Il gergo')">🔊</button></td>
+    <td>A gíria<br><span class="ipa">/il ˈdʒɛr.ɡo/</span><br><span class="pronuncia-guia">(Il DJÉR-go)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il Centro</strong> <button class="audio-btn" onclick="playAudio('Il Centro')">🔊</button></td>
+    <td>O Centro<br><span class="ipa">/il ˈtʃɛn.tro/</span><br><span class="pronuncia-guia">(Il TCHÊN-tro)</span></td>
+    <td><strong>La pronuncia</strong> <button class="audio-btn" onclick="playAudio('La pronuncia')">🔊</button></td>
+    <td>A pronúncia<br><span class="ipa">/la proˈnun.tʃa/</span><br><span class="pronuncia-guia">(La pro-NÚN-tcha)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il Sud / Mezzogiorno</strong> <button class="audio-btn" onclick="playAudio('Il Sud')">🔊</button></td>
+    <td>O Sul<br><span class="ipa">/il sud/, /med.dzoˈdʒor.no/</span><br><span class="pronuncia-guia">(Il súd / Me-dzo-DJÓR-no)</span></td>
+    <td><strong>Il significato</strong> <button class="audio-btn" onclick="playAudio('Il significato')">🔊</button></td>
+    <td>O significado<br><span class="ipa">/il siɲ.ɲi.fiˈka.to/</span><br><span class="pronuncia-guia">(Il si-nhi-fi-CÁ-to)</span></td>
+  </tr>
+   <tr>
+    <td><strong>L'isola</strong> <button class="audio-btn" onclick="playAudio('L\'isola')">🔊</button></td>
+    <td>A ilha<br><span class="ipa">/ˈli.zo.la/</span><br><span class="pronuncia-guia">(LÍ-zo-la)</span></td>
+    <td><strong>La sfumatura</strong> <button class="audio-btn" onclick="playAudio('La sfumatura')">🔊</button></td>
+    <td>A nuance<br><span class="ipa">/la sfu.maˈtu.ra/</span><br><span class="pronuncia-guia">(La sfu-ma-TÚ-ra)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Locale</strong> <button class="audio-btn" onclick="playAudio('Locale')">🔊</button></td>
+    <td>Local<br><span class="ipa">/loˈka.le/</span><br><span class="pronuncia-guia">(Lo-CÁ-le)</span></td>
+    <td><strong>Standard</strong> <button class="audio-btn" onclick="playAudio('Standard')">🔊</button></td>
+    <td>Padrão<br><span class="ipa">/ˈstan.dard/</span><br><span class="pronuncia-guia">(STÁN-dard)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Nazionale</strong> <button class="audio-btn" onclick="playAudio('Nazionale')">🔊</button></td>
+    <td>Nacional<br><span class="ipa">/nat.tsjoˈna.le/</span><br><span class="pronuncia-guia">(Na-tsio-NÁ-le)</span></td>
+    <td><strong>Capire</strong> <button class="audio-btn" onclick="playAudio('Capire')">🔊</button></td>
+    <td>Entender<br><span class="ipa">/kaˈpi.re/</span><br><span class="pronuncia-guia">(Ca-PÍ-re)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial: Lingua, Dialetto e Italiano Regionale</h2>
+<div class="nota-gramatical">
+  <h4>💡 Lingua vs. Dialetto</h4>
+  <p>Na Itália, a diferença entre "língua" e "dialeto" é muito importante. Os dialetos italianos (napoletano, siciliano, veneto, etc.) <strong>não são variações do italiano padrão</strong>. São línguas independentes, com gramática, vocabulário e história próprios, que evoluíram diretamente do latim, assim como o próprio italiano (que é, na verdade, o dialeto de Florença que se tornou a língua nacional).</p>
+  <p>Um falante de um dialeto do Norte pode não entender nada de um dialeto do Sul. A língua italiana padrão é o que une linguisticamente o país.</p>
+  
+  <h4>💡 L'Italiano Regionale</h4>
+  <p>O que a maioria dos italianos fala no dia a dia não é o dialeto puro nem o italiano padrão perfeito da gramática. É o <strong>Italiano Regionale</strong>: o italiano padrão falado com um forte sotaque (<em>accento</em>), cadência (<em>cadenza</em>) e vocabulário (<em>regionalismi</em>) da sua região.</p>
+   <table>
+    <tr><th>Fenômeno</th><th>Descrição</th><th>Exemplo Prático</th></tr>
+    <tr>
+        <td><strong>Accento e Cadenza</strong></td>
+        <td>A "música" da língua. Um milanês fala de forma mais rápida e fechada, um napolitano de forma mais melódica e aberta.</td>
+        <td>A mesma frase, "Andiamo a mangiare", soará muito diferente em Milão e em Nápoles.</td>
+    </tr>
+    <tr>
+        <td><strong>Regionalismi Lessicali</strong></td>
+        <td>Palavras específicas de uma região usadas em uma conversa em italiano.</td>
+        <td>Em Roma, para dizer "menino", se diz "ragazzo", mas também se usa a palavra do dialeto "<strong>pischello</strong>".</td>
+    </tr>
+     <tr>
+        <td><strong>Costruzioni Sintattiche</strong></td>
+        <td>Estruturas gramaticais influenciadas pelo dialeto.</td>
+        <td>No Sul, é comum o uso do passato remoto na fala. No Norte, quase nunca se usa.</td>
+    </tr>
+  </table>
+  <p>Reconhecer estas variações, sem necessariamente falá-las, é uma habilidade de um ouvinte proficiente.</p>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano Standard + Áudio</th><th>Variante Regionale Comune</th><th>Região e Análise</th></tr>
+    <tr><td>Andiamo! <button class="audio-btn" onclick="playAudio('Andiamo!')">🔊</button></td><td>'Nnamo!</td><td><strong>Romanesco (Roma):</strong> Apócope (queda de sílabas) muito comum.</td></tr>
+    <tr><td>Che cosa stai dicendo? <button class="audio-btn" onclick="playAudio('Che cosa stai dicendo?')">🔊</button></td><td>Che stai a dì?</td><td><strong>Romanesco:</strong> Uso de `stare a + infinito` em vez de `stare + gerundio`.</td></tr>
+    <tr><td>Il ragazzo / La ragazza <button class="audio-btn" onclick="playAudio('Il ragazzo')">🔊</button></td><td>Il tipo / La tipa</td><td><strong>Milanese/Norte:</strong> "Tipo/a" é muito usado para se referir a alguém.</td></tr>
+    <tr><td>Che bello! <button class="audio-btn" onclick="playAudio('Che bello!')">🔊</button></td><td>Che figata!</td><td><strong>Norte/Gíria Nacional:</strong> Expressão muito comum para algo "legal".</td></tr>
+    <tr><td>Non mi importa. <button class="audio-btn" onclick="playAudio('Non mi importa.')">🔊</button></td><td>Non me ne frega niente.</td><td><strong>Gíria Nacional (origem Romana):</strong> Forma muito comum e forte de dizer "não me importo".</td></tr>
+    <tr><td>Andiamo a mangiare. <button class="audio-btn" onclick="playAudio('Andiamo a mangiare.')">🔊</button></td><td>Andiamo a magnà.</td><td><strong>Romanesco:</strong> O infinitivo `-are` frequentemente vira `-à`.</td></tr>
+    <tr><td>Un po' di... <button class="audio-btn" onclick="playAudio('Un po\' di...')">🔊</button></td><td>Un attimino di...</td><td><strong>Norte:</strong> `Attimino` (diminutivo de `attimo`) é usado no lugar de `un po'`.</td></tr>
+    <tr><td>Papà <button class="audio-btn" onclick="playAudio('Papà')">🔊</button></td><td>Babbo</td><td><strong>Toscana/Centro:</strong> `Babbo` é a palavra padrão para "pai" em vez de `papà`.</td></tr>
+    <tr><td>L'immondizia / I rifiuti <button class="audio-btn" onclick="playAudio('L\'immondizia')">🔊</button></td><td>Il rusco</td><td><strong>Romanesco:</strong> Palavra dialetal para "lixo".</td></tr>
+    <tr><td>Niente di speciale. <button class="audio-btn" onclick="playAudio('Niente di speciale.')">🔊</button></td><td>Niente di che.</td><td><strong>Gíria Nacional:</strong> Expressão muito comum para "nada demais".</td></tr>
+    <tr><td>Il cocomero / L'anguria <button class="audio-btn" onclick="playAudio('Il cocomero')">🔊</button></td><td>(Varia)</td><td><strong>Centro-Sul / Norte:</strong> `Cocomero` é melancia no Centro-Sul; `Anguria` é no Norte.</td></tr>
+    <tr><td>Lavorare <button class="audio-btn" onclick="playAudio('Lavorare')">🔊</button></td><td>Faticare</td><td><strong>Sul:</strong> `Faticare` (fatigar) é usado como sinônimo de `lavorare`.</td></tr>
+    <tr><td>Ho capito. <button class="audio-btn" onclick="playAudio('Ho capito.')">🔊</button></td><td>Ho afferrato.</td><td><strong>Gíria Nacional:</strong> "Afferrare" (agarrar) é usado como "entender".</td></tr>
+    <tr><td>Che cosa vuoi? <button class="audio-btn" onclick="playAudio('Che cosa vuoi?')">🔊</button></td><td>Che t'aggia dì?</td><td><strong>Napoletano:</strong> Expressão que significa "O que eu posso te dizer?".</td></tr>
+    <tr><td>Forza, andiamo! <button class="audio-btn" onclick="playAudio('Forza, andiamo!')">🔊</button></td><td>Dai, su!</td><td><strong>Gíria Nacional:</strong> `Dai` e `su` são interjeições muito comuns de encorajamento.</td></tr>
+    <tr><td>Amico mio <button class="audio-btn" onclick="playAudio('Amico mio')">🔊</button></td><td>Frate' / Ué, guagliò!</td><td><strong>Gíria Jovem / Napoletano:</strong> "Fratello" / "Ragazzo".</td></tr>
+    <tr><td>È molto buono. <button class="audio-btn" onclick="playAudio('È molto buono.')">🔊</button></td><td>È la fine del mondo.</td><td><strong>Gíria Nacional:</strong> Significa "é o fim do mundo" (de tão bom).</td></tr>
+    <tr><td>Mi piace da morire. <button class="audio-btn" onclick="playAudio('Mi piace da morire.')">🔊</button></td><td>Mi fa impazzire.</td><td><strong>Gíria Nacional:</strong> "Me enlouquece" (no bom sentido).</td></tr>
+    <tr><td>Stai scherzando? <button class="audio-btn" onclick="playAudio('Stai scherzando?')">🔊</button></td><td>Ma che davero?</td><td><strong>Romanesco:</strong> "Mas é sério?".</td></tr>
+    <tr><td>Il fidanzato / La fidanzata <button class="audio-btn" onclick="playAudio('Il fidanzato')">🔊</button></td><td>Il moroso / La morosa</td><td><strong>Norte (especialmente Lombardia/Veneto):</strong> Palavra comum para namorado/a.</td></tr>
+    <tr><td>Fare una brutta figura. <button class="audio-btn" onclick="playAudio('Fare una brutta figura.')">🔊</button></td><td>Fare una figuraccia.</td><td><strong>Gíria Nacional:</strong> Forma mais forte e comum (passar uma vergonha).</td></tr>
+    <tr><td>Lasciami in pace! <button class="audio-btn" onclick="playAudio('Lasciami in pace!')">🔊</button></td><td>Mollami!</td><td><strong>Gíria Nacional:</strong> "Larga-me!".</td></tr>
+    <tr><td>Che noia! <button class="audio-btn" onclick="playAudio('Che noia!')">🔊</button></td><td>Che palle!</td><td><strong>Gíria Nacional (muito informal):</strong> "Que saco!".</td></tr>
+    <tr><td>Non ho soldi. <button class="audio-btn" onclick="playAudio('Non ho soldi.')">🔊</button></td><td>Sono al verde.</td><td><strong>Gíria Nacional:</strong> "Estou no verde" (estou sem dinheiro).</td></tr>
+    <tr><td>Non capisco. <button class="audio-btn" onclick="playAudio('Non capisco.')">🔊</button></td><td>Non ci sto capendo niente.</td><td><strong>Gíria Nacional:</strong> Forma enfática (Não estou entendendo nada disso).</td></tr>
+    <tr><td>Mamma mia! <button class="audio-btn" onclick="playAudio('Mamma mia!')">🔊</button></td><td>Ammazza!</td><td><strong>Romanesco:</strong> Interjeição de surpresa ou admiração.</td></tr>
+    <tr><td>Che buono! <button class="audio-btn" onclick="playAudio('Che buono!')">🔊</button></td><td>Troppo buono!</td><td><strong>Gíria Jovem/Nacional:</strong> "Bom demais!".</td></tr>
+    <tr><td>Molto / Tanto <button class="audio-btn" onclick="playAudio('Molto')">🔊</button></td><td>Un sacco di...</td><td><strong>Gíria Nacional:</strong> "Um monte de...". Ex: <em>Ho un sacco di lavoro</em>.</td></tr>
+    <tr><td>Va bene. <button class="audio-btn" onclick="playAudio('Va bene.')">🔊</button></td><td>Ci sta.</td><td><strong>Gíria Jovem/Nacional:</strong> "Ok", "Combina", "Faz sentido".</td></tr>
+    <tr><td>È fantastico! <button class="audio-btn" onclick="playAudio('È fantastico!')">🔊</button></td><td>Spacca!</td><td><strong>Gíria Jovem:</strong> "Arrasa!".</td></tr>
+    <tr><td>Non ti preoccupare. <button class="audio-btn" onclick="playAudio('Non ti preoccupare.')">🔊</button></td><td>Stai tranquillo/a. / Stai sereno/a.</td><td><strong>Gíria Nacional:</strong> "Fique tranquilo/a".</td></tr>
+    <tr><td>Sul serio? <button class="audio-btn" onclick="playAudio('Sul serio?')">🔊</button></td><td>Dici davvero?</td><td><strong>Gíria Nacional:</strong> "Você está falando sério?".</td></tr>
+    <tr><td>Esatto. <button class="audio-btn" onclick="playAudio('Esatto.')">🔊</button></td><td>Appunto.</td><td><strong>Gíria Nacional:</strong> "Exato", "Isso mesmo".</td></tr>
+    <tr><td>Sto bene. <button class="audio-btn" onclick="playAudio('Sto bene.')">🔊</button></td><td>Tutto a posto.</td><td><strong>Gíria Nacional:</strong> "Tudo em ordem".</td></tr>
+    <tr><td>È ovvio. <button class="audio-btn" onclick="playAudio('È ovvio.')">🔊</button></td><td>Ci mancherebbe.</td><td><strong>Gíria Nacional:</strong> "Só faltava essa", "Claro".</td></tr>
+    <tr><td>Non importa. <button class="audio-btn" onclick="playAudio('Non importa.')">🔊</button></td><td>Fa lo stesso.</td><td><strong>Gíria Nacional:</strong> "Tanto faz".</td></tr>
+    <tr><td>In bocca al lupo! <button class="audio-btn" onclick="playAudio('In bocca al lupo!')">🔊</button></td><td>Crepi il lupo!</td><td><strong>Nacional:</strong> Resposta correta a "Boa sorte!".</td></tr>
+    <tr><td>Ci vediamo dopo. <button class="audio-btn" onclick="playAudio('Ci vediamo dopo.')">🔊</button></td><td>A dopo.</td><td><strong>Nacional:</strong> Forma curta e comum de "Até mais tarde".</td></tr>
+    <tr><td>Allora... <button class="audio-btn" onclick="playAudio('Allora...')">🔊</button></td><td>Insomma...</td><td><strong>Nacional:</strong> "Enfim...", "Resumindo...".</td></tr>
+    <tr><td>Che disastro! <button class="audio-btn" onclick="playAudio('Che disastro!')">🔊</button></td><td>Che casino!</td><td><strong>Gíria Nacional (muito informal):</strong> "Que bagunça!", "Que confusão!".</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: L'Italiano, una Lingua Mille Lingue</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Quando si parla dell'Italia, è impossibile non parlare della sua incredibile diversità linguistica. L'italiano che studiamo, l'italiano standard, è la lingua ufficiale, ma per strada, in famiglia, al mercato, si sente un'altra musica. Ogni regione, a volte ogni singolo paese, ha la sua parlata, un italiano regionale ricco di parole ed espressioni che vengono dal dialetto locale. A Roma, se chiedi a un amico "Andiamo?", ti risponderà "'Nnamo!". A Milano, un ragazzo non è solo un "ragazzo", ma anche un "tipo". A Napoli, per dire "ragazzo" si usa "guagliò". Queste non sono solo curiosità, ma l'anima della lingua. Capire queste sfumature non significa parlare il dialetto, ma comprendere come l'italiano vive e respira nelle bocche dei suoi parlanti. Significa capire che l'Italia non è una, ma tante "Italie" diverse, ognuna con la sua storia, la sua cultura e, soprattutto, la sua voce.
+</p>
+<p><strong>Pergunta:</strong> Qual é a principal ideia do texto?</p>
+<ol type="A">
+  <li>Che tutti in Italia parlano solo l'italiano standard.</li>
+  <li>Che i dialetti sono più importanti dell'italiano e dovrebbero sostituirlo.</li>
+  <li>Che la vera ricchezza della lingua italiana sta nella sua diversità, espressa attraverso gli italiani regionali e le influenze dei dialetti.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Se um amigo em Roma te diz "'Nnamo ar cinema!", o que ele está propondo em italiano standard?</li>
+    <li>Qual é a diferença fundamental entre um "dialetto" e um "accento"?</li>
+    <li>Na Toscana, como é mais comum chamar o próprio pai: "papà" ou "babbo"?</li>
+    <li>A expressão "Che figata!" é usada para expressar: a) raiva, b) surpresa positiva, c) tristeza.</li>
+    <li>Traduza a expressão "Sono al verde" para o italiano standard.</li>
+    <li>Se alguém te deseja "In bocca al lupo!", qual é a resposta correta?</li>
+    <li>A palavra "rusco" é um regionalismo de qual cidade para indicar o lixo?</li>
+    <li>Qual é o significado da expressão "fare la scarpetta"?</li>
+    <li>Se um milanês fala da sua "morosa", de quem ele está falando?</li>
+    <li>Traduza a expressão "Ci sta" para o português em um contexto de aprovação.</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: La Gorgia Toscana</h4>
+  <p>Um dos sotasques mais famosos (e às vezes imitados de forma cômica) é o da Toscana, a região de Florença. Sua característica principal é a "gorgia", a pronúncia aspirada das consoantes `c`, `t`, `p` quando estão entre duas vogais.</p>
+  <ul>
+    <li>O `c` (som de /k/) vira um som de `h` aspirado, como no inglês "house".
+      <ul>
+        <li>Ex: la <strong>c</strong>asa -> "la hasa", ami<strong>c</strong>o -> "amiho"</li>
+      </ul>
+    </li>
+    <li>O `t` e o `p` também podem ser aspirados, mas de forma menos intensa.</li>
+  </ul>
+   <p>Você não precisa imitar a gorgia, mas reconhecê-la é muito importante. Isso te ajudará a entender por que um florentino parece "engolir" algumas consoantes e te dará uma maior compreensão da diversidade fonética da Itália.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Terrone e Polentone</h4>
+  <p>A rivalidade histórica e econômica entre o Norte e o Sul da Itália gerou dois apelidos, muitas vezes usados de forma pejorativa, mas que hoje também são usados de forma irônica. <strong>"Polentone"</strong> (comedor de polenta) é como os sulistas às vezes se referem aos nortistas, associando-os a um prato típico do Norte e a um estereótipo de serem frios e trabalhadores incansáveis. Por outro lado, <strong>"Terrone"</strong> é como os nortistas às vezes chamam os sulistas, com uma conotação ligada à "terra" e a um estereótipo de serem menos industriais e mais apegados a tradições rurais. Embora essas palavras possam ser ofensivas dependendo do contexto, entendê-las é crucial para compreender as complexas dinâmicas sociais e culturais que moldam as "várias Itálias".</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>A Itália possui uma imensa <strong>diversidade linguística</strong>; os dialetos não são variações do italiano, mas línguas com origens próprias.</li>
+  <li>O que se fala no dia a dia é o <strong>Italiano Regionale</strong>, o italiano padrão com sotaques, cadências e vocabulário locais.</li>
+  <li>Reconhecer <strong>regionalismos</strong> e <strong>expressões idiomáticas</strong> é uma habilidade de nível C1/C2 que aprofunda a compreensão cultural.</li>
+  <li>Entender a variação linguística é entender as "muitas Itálias" dentro da Itália.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Escolha 3 expressões ou regionalismos que você aprendeu nesta aula. Escreva um pequeno diálogo de 3 linhas onde você usa cada uma delas de forma natural. Exemplo: <em>A: "Allora, andiamo a mangiare?" B: "Sì, 'nnamo! Ho una fame... non ci vedo più!" A: "Ci sta! Conosco un posto che è la fine del mondo."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (Che la vera ricchezza della lingua italiana sta nella sua diversità, espressa attraverso gli italiani regionali e le influenze dei dialetti.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Andiamo al cinema!</li>
+    <li>Um "dialetto" é uma língua separada com sua própria gramática, enquanto um "accento" é apenas a maneira de pronunciar a língua padrão.</li>
+    <li>Babbo.</li>
+    <li>b) surpresa positiva</li>
+    <li>Non ho soldi.</li>
+    <li>Crepi il lupo! (ou simplesmente "Crepi!")</li>
+    <li>Roma.</li>
+    <li>Usar um pedaço de pão para limpar o molho que sobrou no prato.</li>
+    <li>Da sua namorada (la sua fidanzata).</li>
+    <li>"Ok", "Pode ser", "Faz sentido".</li>
+  </ol>
+</div>
+
+</body>
+</html>
